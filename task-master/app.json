@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Task Master",
+    "slug": "task-master",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    
+    "newArchEnabled": false,
+    "edgeToEdgeEnabled": false,
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": { "supportsTablet": true },
+    "android": {
+      "adaptiveIcon": { "backgroundColor": "#ffffff" },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {}
+  }
+}
+
